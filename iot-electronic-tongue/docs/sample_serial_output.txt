@@ -1,0 +1,15 @@
+================================
+pH: 6.95 | TDS: 185 ppm
+E1: 0.72 V  E2: 0.68 V
+E3: 1.64 V  E4: 0.55 V
+Herb Detected: normal water 
+Taste Profile: neutral
+================================
+
+================================
+pH: 4.88 | TDS: 1240 ppm
+E1: 0.95 V  E2: 1.12 V
+E3: 0.90 V  E4: 1.48 V
+Herb Detected: lemon with water 
+Taste Profile:  sour
+================================
